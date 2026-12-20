@@ -1,4 +1,16 @@
+// import { readInput } from "./InputReader.js"
+
 export function isNumberPrime(n){
+    if (typeof n !== "number") {
+        console.log("Invalid Input! Please enter a number.")
+        return false
+    }
+
+    if (n < 0) {
+        console.log("Invalid Input! Please enter a whole number rather than an integer.")
+        return false
+    }
+
     if (n == 0 || n == 1) {
         return false
     } else if (n == 2) {
@@ -13,3 +25,9 @@ export function isNumberPrime(n){
         return true
     }
 }
+
+// readInput.question("Is this number prime: ", num => {
+//     console.log(isNumberPrime(num))
+
+//     readInput.close()
+// })
