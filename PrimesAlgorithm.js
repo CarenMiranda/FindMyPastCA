@@ -1,8 +1,13 @@
 import { isNumberPrime } from "./IsNumberPrime.js"
-
-let primes = []
+import { isNotNumber } from "./Utilitites.js"
 
 function listOfPrimes(n) {
+    let primes = []
+
+    if (isNotNumber(n)) {
+        return []
+    }
+
     let i = 0
 
     while (primes.length != n) {
@@ -13,14 +18,16 @@ function listOfPrimes(n) {
         i += 1
     }
 
-    // return [0].concat(primes)
     return primes
-    // generateMultiplicationTable(primes)
 }
 
 export function generateMultiplicationTable(num) {
+    if (isNotNumber(num)) {
+        return []
+    }
+
     const primes = listOfPrimes(num)
-    console.log(primes)
+    // console.log(primes)
     
     if (!primes) {
         return []
