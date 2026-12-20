@@ -2,15 +2,7 @@ import { isNumberPrime } from "./IsNumberPrime.js"
 
 let primes = []
 
-function isNotNumber (n) {
-    return typeof n !== "number"
-}
-
 function listOfPrimes(n) {
-    if (isNotNumber(n)) {
-        return []
-    }
-
     let i = 0
 
     while (primes.length != n) {
@@ -27,10 +19,6 @@ function listOfPrimes(n) {
 }
 
 export function generateMultiplicationTable(num) {
-    if (isNotNumber(num)) {
-        return []
-    }
-
     const primes = listOfPrimes(num)
     console.log(primes)
     
