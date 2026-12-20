@@ -1,6 +1,7 @@
 import { isNumberPrime } from "../src/IsNumberPrime.js"
 import { jest } from '@jest/globals';
 
+/** Restores console spies after each prime validation test. */
 afterEach(() => {
     jest.restoreAllMocks();
 })

@@ -1,6 +1,7 @@
 import { listOfPrimes, generateMultiplicationTable, displayTable } from "../src/PrimesAlgorithm.js"
 import { jest } from "@jest/globals"
 
+/** Restores Jest spies after each prime algorithm test. */
 afterEach(() => {
     jest.restoreAllMocks()
 })

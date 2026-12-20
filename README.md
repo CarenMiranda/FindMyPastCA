@@ -5,4 +5,6 @@
 4. To run the test suites, perform the command `npm test`
 
 # Notes
-The latest version of NodeJS LTS, v26.15.1, is used for the application development.
+* The latest version of NodeJS LTS, v26.15.1, is used for the application development.
+
+* AI assitance was used to identify test cases and add jsdoc to the describe the functions.

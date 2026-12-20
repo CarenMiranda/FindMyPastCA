@@ -1,5 +1,11 @@
 import { isNotNumber } from "./Utilitites.js"
 
+/**
+ * Determines whether a value is a prime number.
+ * Invalid, negative, zero, and one values are considered not prime.
+ * @param {*} n The value to check.
+ * @returns {boolean} True when n is a prime number; otherwise false.
+ */
 export function isNumberPrime(n){
     if (isNotNumber(n)) {
         console.log("Invalid Input! Please enter a number.")
