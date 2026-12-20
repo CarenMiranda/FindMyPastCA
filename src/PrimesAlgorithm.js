@@ -1,7 +1,7 @@
 import { isNumberPrime } from "./IsNumberPrime.js"
 import { isNotNumber } from "./Utilitites.js"
 
-function listOfPrimes(n) {
+export function listOfPrimes(n) {
     if (isNotNumber(n)) {
         return []
     }
