@@ -1,9 +1,9 @@
-import { isNumberPrime } from "./IsNumberPrime.js"
+import { isNumberPrime } from "../src/IsNumberPrime.js"
 import { jest } from '@jest/globals';
 
 afterEach(() => {
     jest.restoreAllMocks();
-});
+})
 
 test('Check if a valid whole number is prime', () => {
     expect(isNumberPrime(79)).toBe(true)

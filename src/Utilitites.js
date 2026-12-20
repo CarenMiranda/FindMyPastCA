@@ -1,5 +1,5 @@
 import { generateMultiplicationTable } from "./PrimesAlgorithm.js"
-import { readInput } from "./InputReader.js"
+import rl from "readline-promise"
 
 export function isNotNumber(num) {
     const number = Number(num)
@@ -9,6 +9,13 @@ export function isNotNumber(num) {
 }
 
 export function readUserInput() {
+    const readline = rl.default
+
+    const readInput = readline.createInterface({
+        input: process.stdin,
+        output: process.stdout,
+    })
+    
     readInput.question(`Enter a number N: `, num => {
 
         if (isNotNumber(num)) {

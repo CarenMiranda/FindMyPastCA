@@ -1,9 +1,4 @@
-import { generateMultiplicationTable } from "./PrimesAlgorithm.js"
-import { jest } from '@jest/globals';
-
-afterEach(() => {
-    jest.restoreAllMocks();
-});
+import { generateMultiplicationTable } from "../src/PrimesAlgorithm.js"
 
 test('Check if the input N is a valid number', () => {
     expect(generateMultiplicationTable("a")).toEqual([])

@@ -2,7 +2,7 @@
   "type": "module",
   "scripts": {
     "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js",
-    "start": "node ./Run.js"
+    "start": "node ./src/Run.js"
   },
   "dependencies": {
     "readline-promise": "^1.0.5"
