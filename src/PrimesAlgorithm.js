@@ -2,12 +2,11 @@ import { isNumberPrime } from "./IsNumberPrime.js"
 import { isNotNumber } from "./Utilitites.js"
 
 function listOfPrimes(n) {
-    let primes = []
-
     if (isNotNumber(n)) {
         return []
     }
 
+    let primes = []
     let i = 0
 
     while (primes.length != n) {
@@ -21,19 +20,17 @@ function listOfPrimes(n) {
     return primes
 }
 
-export function generateMultiplicationTable(num) {
-    if (isNotNumber(num)) {
-        return []
-    }
+export function generateMultiplicationTable(primes) {
+    // if (isNotNumber(num)) {
+    //     return []
+    // }
 
-    const primes = listOfPrimes(num)
-    // console.log(primes)
-    
+    // const primes = listOfPrimes(num)    
     if (!primes) {
         return []
     }
 
-    // Mulitply the array elements and generate an array of size (N + 1) * 2
+    // Multiply each prime number with the prime numbers array to produce the table 
     let multiplicationTable = []
 
     for (const prime of primes) {
@@ -45,4 +42,21 @@ export function generateMultiplicationTable(num) {
     }
 
     return multiplicationTable
+}
+
+export function displayTable(num) {
+    const primes = listOfPrimes(num)    
+    
+    if (!primes) {
+        return []
+    }
+
+    console.log([" "].concat(primes.map(prime => prime.toString())).join("|"))
+
+    const multipliedTables = generateMultiplicationTable(primes)
+    
+    for (let i = 0; i < multipliedTables.length; i += 1) {
+        const row = [primes[i]].concat(multipliedTables[i]).join("|")
+        console.log(row)
+    }
 }

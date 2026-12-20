@@ -1,4 +1,4 @@
-import { generateMultiplicationTable } from "./PrimesAlgorithm.js"
+import { displayTable } from "./PrimesAlgorithm.js"
 import rl from "readline-promise"
 
 export function isNotNumber(num) {
@@ -15,7 +15,7 @@ export function readUserInput() {
         input: process.stdin,
         output: process.stdout,
     })
-    
+
     readInput.question(`Enter a number N: `, num => {
 
         if (isNotNumber(num)) {
@@ -24,7 +24,7 @@ export function readUserInput() {
             return
         }
 
-        console.log(generateMultiplicationTable(num))
+        displayTable(num)
         readInput.close()
     })
 }
