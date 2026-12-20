@@ -1,6 +1,12 @@
 {
   "type": "module",
+  "scripts": {
+    "test": "jest"
+  },
   "dependencies": {
     "readline-promise": "^1.0.5"
+  },
+  "devDependencies": {
+    "jest": "^30.5.2"
   }
 }
