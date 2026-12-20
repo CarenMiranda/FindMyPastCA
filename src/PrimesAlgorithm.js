@@ -2,7 +2,7 @@ import { isNumberPrime } from "./IsNumberPrime.js"
 import { isNotNumber } from "./Utilitites.js"
 
 export function listOfPrimes(n) {
-    if (isNotNumber(n)) {
+    if (isNotNumber(n) || n === 0) {
         return []
     }
 
@@ -20,12 +20,7 @@ export function listOfPrimes(n) {
     return primes
 }
 
-export function generateMultiplicationTable(primes) {
-    // if (isNotNumber(num)) {
-    //     return []
-    // }
-
-    // const primes = listOfPrimes(num)    
+export function generateMultiplicationTable(primes) {  
     if (!primes) {
         return []
     }
@@ -47,7 +42,7 @@ export function generateMultiplicationTable(primes) {
 export function displayTable(num) {
     const primes = listOfPrimes(num)    
     
-    if (!primes) {
+    if (primes.length === 0) {
         return []
     }
 
@@ -59,4 +54,6 @@ export function displayTable(num) {
         const row = [primes[i]].concat(multipliedTables[i]).join("|")
         console.log(row)
     }
+
+    return multipliedTables
 }
