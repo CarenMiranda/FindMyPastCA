@@ -6,18 +6,22 @@ afterEach(() => {
 });
 
 test('Check if a valid whole number is prime', () => {
-    expect(isNumberPrime(1)).toBe(false)
+    expect(isNumberPrime(79)).toBe(true)
 })
 
 test('Check if an non-whole number is prime', () => {
     expect(isNumberPrime(-30)).toBe(false)
 })
 
-test('Check if an non-number is prime', () => {
+test('Check if an invalid input like number or letter is prime', () => {
     const consoleSpy = jest.spyOn(console, 'log')
-    
+
     expect(isNumberPrime("Stella")).toBe(false)
 
     expect(consoleSpy).toHaveBeenCalled()
     expect(consoleSpy).toHaveBeenCalledWith("Invalid Input! Please enter a number.")
+})
+
+test('Check if a large input is prime' , () => {
+    expect(isNumberPrime(1093575670)).toBe(false)
 })
