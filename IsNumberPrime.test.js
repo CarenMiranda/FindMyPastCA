@@ -13,7 +13,7 @@ test('Check if an non-whole number is prime', () => {
     expect(isNumberPrime(-30)).toBe(false)
 })
 
-test('Check if an invalid input like number or letter is prime', () => {
+test('Check if an invalid input like a letter is prime', () => {
     const consoleSpy = jest.spyOn(console, 'log')
 
     expect(isNumberPrime("Stella")).toBe(false)
